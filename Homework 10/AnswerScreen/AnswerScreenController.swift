@@ -4,9 +4,9 @@ import SnapKit
 class AnswerScreenController: UIViewController {
    
     var isCorrect = false
-    var selectedOption: String = ""
-    var onClose: (() -> Void)?
-    
+//    var selectedOption: String = ""
+//    var onClose: (() -> Void)?
+//    
     private let resultLabel: UILabel = {
         let label = UILabel()
         label.textAlignment = .center
