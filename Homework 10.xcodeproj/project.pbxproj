@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		286767EB2FCCB48800A7F1DE /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 286767EA2FCCB48800A7F1DE /* SnapKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		286767D12FCCB2D900A7F1DE /* Homework 10.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Homework 10.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				286767EB2FCCB48800A7F1DE /* SnapKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 			);
 			name = "Homework 10";
 			packageProductDependencies = (
+				286767EA2FCCB48800A7F1DE /* SnapKit */,
 			);
 			productName = "Homework 10";
 			productReference = 286767D12FCCB2D900A7F1DE /* Homework 10.app */;
@@ -107,6 +113,9 @@
 			);
 			mainGroup = 286767C82FCCB2D800A7F1DE;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				286767E92FCCB48800A7F1DE /* XCRemoteSwiftPackageReference "snapkit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 286767D22FCCB2D900A7F1DE /* Products */;
 			projectDirPath = "";
@@ -341,6 +350,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		286767E92FCCB48800A7F1DE /* XCRemoteSwiftPackageReference "snapkit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/snapkit/snapkit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		286767EA2FCCB48800A7F1DE /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 286767E92FCCB48800A7F1DE /* XCRemoteSwiftPackageReference "snapkit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 286767C92FCCB2D900A7F1DE /* Project object */;
 }
